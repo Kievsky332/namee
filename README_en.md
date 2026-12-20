@@ -1,3 +1,6 @@
+<p align="right">
+  <a href="README.md">🇷🇺 RU</a> | <b0>🇺🇸 EN</b>
+</p>
 <p align="center">
   <img src="tenor.gif" alt="Greeting" width="600">
 </p>
